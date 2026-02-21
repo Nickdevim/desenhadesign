@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Desenho</title>
+
+    <!-- AQUI É ONDE O CSS É CARREGADO -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TELA 1 — INÍCIO -->
+    <section id="tela-inicio" class="tela ativa">
+        <div class="container">
+            <h1 class="titulo">Jogo de Desenho</h1>
+            <button class="botao" onclick="irPara('tela-equipes')">Começar</button>
+        </div>
+    </section>
+
+    <!-- TELA 2 — ESCOLHER EQUIPES -->
+    <section id="tela-equipes" class="tela">
+        <div class="container">
+            <h1 class="titulo">Quantas equipes?</h1>
+
+            <div class="botoes-equipes">
+                <button class="botao" onclick="selecionarEquipes(2)">2 equipes</button>
+                <button class="botao" onclick="selecionarEquipes(3)">3 equipes</button>
+                <button class="botao" onclick="selecionarEquipes(4)">4 equipes</button>
+            </div>
+
+            <button class="voltar" onclick="irPara('tela-inicio')">Voltar</button>
+        </div>
+    </section>
+
+  <!-- TELA 3 — DADO + CATEGORIA -->
+<section id="tela-dado" class="tela">
+    <div class="container">
+
+        <h1 class="titulo">Rodada</h1>
+
+        <p class="info-equipes">
+            Equipes jogando: <strong><span id="qtd-equipes">-</span></strong>
+        </p>
+
+        <div class="painel-dado">
+            <p class="label">Dado</p>
+            <div id="resultado-dado" class="caixa-info">🎲</div>
+
+            <p class="label">Categoria</p>
+            <div id="resultado-categoria" class="caixa-info">?</div>
+        </div>
+
+        <button class="botao" onclick="rolarDado()">Rolar dado</button>
+        <button class="relogio" onclick="iniciarTimer()">Iniciar tempo</button>
+        <button class="voltar" onclick="irPara('tela-equipes')">Voltar</button>
+    </div>
+</section>
+
+<!-- TELA 4 — TIMER -->
+<section id="tela-timer" class="tela">
+    <div class="container">
+
+        <h1 class="titulo">Tempo</h1>
+
+        <div id="contador" class="timer">
+            90
+        </div>
+
+        <button class="botao voltar" onclick="irPara('tela-dado')">Voltar</button>
+
+    </div>
+</section>
+
+ <!-- carrega o JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>

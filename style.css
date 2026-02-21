@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #1e5aff;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+
+.titulo {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.botao {
+    background: #ffcc00;
+    color: black;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 4px 4px 0px #000000;
+    transition: 0.2s;
+}
+
+.botao:active {
+    transform: translate(3px, 3px);
+    box-shadow: 1px 1px 0px #000000;
+}
+
+/* As novas regras */
+
+.tela {
+    display: none;
+}
+
+.tela.ativa {
+    display: block;
+}
+
+.botoes-equipes {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.voltar {
+    background: #ff4444;
+    padding: 12px;
+    border-radius: 15px;
+    margin-top: 25px;
+    font-weight: bold;
+    
+}
+.painel-dado {
+    margin-top: 30px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+
+.label {
+    margin-top: 20px;
+    font-size: 20px;
+    color: white;
+    font-weight: 600;
+}
+
+.caixa-info {
+    background: white;
+    padding: 12px;
+    border-radius: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+.relogio {
+    background: #ffffff;
+    margin-top: 30px;
+    }
+
+.info-equipes {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.timer {
+    background: #ffde59;
+    color: black;
+    font-size: 48px;
+    font-weight: bold;
+    padding: 30px 50px;
+    border-radius: 25px;
+    box-shadow: 4px 4px 0px #000;
+}
